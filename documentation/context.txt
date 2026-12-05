@@ -1,0 +1,24 @@
+# Project Context & Story
+
+## 1. Origin & Learning Philosophy
+This project started informally in my Downloads folder—just a small personal chatbot experiment. Even though it wasn't finished at the time, seeing the rendered HTML page work convinced me the project was truly worthwhile.
+
+Even in an era where people build everything with AI, I want to build this hands-on, understand the nuts and bolts, and move deliberately. Letting AI generate an entire project while I do something else isn't effective; understanding how the pieces fit together makes the journey practical and impactful.
+
+## 2. Why I'm Building It (Past, Present & Goals)
+- **AWS Student Group (Guru Nanak Dev Engineering College, Bidar):** As the AWS leader for our student group, members often have questions and doubts. I wanted to deploy a lightweight, link-accessible chatbot so anyone in the group can open a link and get answers immediately.
+- **Open FAQ Seed & Self-Updating Loop:** Even though we don't have many student questions yet, I want to start with an open FAQ seeded with questions from my friends and me. Unanswered questions can be collected (e.g., via Google Form/Sheet) and later fed back into the knowledge base in a loop so the chatbot keeps improving automatically.
+- **AI Course Project (~10 marks):** I also need a chatbot for an Artificial Intelligence course assignment. While no specific algorithm is mandated, I want to keep room to explore AI/NLP techniques.
+- **Infrastructure & Future E-Commerce Learning:** I have ~$200 in leftover AWS credits (most AWS services work, except AWS Bedrock which is blocked due to payment/account restrictions). Instead of relying only on auto-managed hosting, I want to use this project to learn how to run and manage my own backend on AWS (both serverless AWS Lambda and self-managed EC2 instances)—skills that will help me host and manage a full e-commerce website in the future.
+
+## 3. Technical Direction & Constraints
+- **Hybrid ("Mix") Chatbot Architecture:**
+  - Support pure rule-based, FAQ-based, AI-based, and **Hybrid** modes.
+  - In Hybrid mode, a fast, free rule/FAQ matcher handles known questions first; when it doesn't find a confident match, it falls back to an AI API.
+- **AI Provider (No Bedrock):** Since AWS Bedrock is unavailable on my account, I will use my **Ollama Pro** account (\$20 top-up / \$60 usage balance) via the Ollama Cloud API (`https://ollama.com/api/chat`) with a Chinese model.
+- **Split Hosting Option:**
+  - **Frontend:** Host on **Netlify or Vercel** under my custom subdomain (or AWS S3 / Firebase as alternatives).
+  - **Backend (Python):** Host on **AWS** (Lambda + API Gateway for serverless, and/or an EC2 instance to practice server/node administration).
+
+## 4. Long-Term Vision (Open-Source Framework)
+Beyond a single FAQ bot, I want to turn this into an open-source, customizable chatbot framework/library. Anyone should be able to pick a chatbot type or persona (such as Flutter-style, ChatGPT-style, Claude-style, or a cute pet mascot), choose a theme, colors, and style, and have a customized chatbot ready in just a few clicks.

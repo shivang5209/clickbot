@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>FAQ Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="header-inner">
+        <div class="avatar">🤖</div>
+        <div class="header-text">
+          <h1 id="botName">FAQ Assistant</h1>
+          <p class="status"><span class="dot"></span> Online · Rule-based · No AI</p>
+        </div>
+        <button id="resetBtn" class="icon-btn" title="Restart chat" aria-label="Restart chat">↺</button>
+      </div>
+    </header>
+
+    <main id="chat" class="chat" aria-live="polite"></main>
+
+    <div id="quickReplies" class="quick-replies"></div>
+
+    <form id="inputForm" class="input-bar" autocomplete="off">
+      <input id="input" type="text" placeholder="Type your question…" aria-label="Message" maxlength="500" />
+      <button type="submit" id="sendBtn" aria-label="Send">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+      </button>
+    </form>
+  </div>
+
+  <script src="config.js" onerror="window.__noConfig=true"></script>
+  <script src="matcher.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

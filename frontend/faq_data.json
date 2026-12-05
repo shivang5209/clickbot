@@ -1,0 +1,250 @@
+{
+  "bot_name": "FAQ Assistant",
+  "greeting": "Hi! 👋 I'm your FAQ assistant. Ask me anything about our group, or tap a topic below.",
+  "thanks": "You're welcome! 😊 Anything else I can help with?",
+  "help": "Here are topics I can help with. Tap one or type your question:",
+  "fallback": "Hmm, I couldn't find an exact answer for that. 🤔 Try rephrasing with simpler keywords, or pick one of the suggested questions below. You can also message an admin.",
+  "threshold": 12,
+  "faqs": [
+    {
+      "id": "about_1",
+      "category": "About",
+      "question": "What is this group about?",
+      "answer": "This is a community group for learning, sharing and growing together. We discuss tips, resources, events and help each other. You're welcome to ask questions and share your knowledge!",
+      "keywords": ["group", "about", "purpose", "what", "community", "this", "platform"],
+      "patterns": ["what is (this|the) group", "about (this|the) group", "what does this group do", "what is this"]
+    },
+    {
+      "id": "about_2",
+      "category": "About",
+      "question": "Who can join this group?",
+      "answer": "Anyone interested in learning and contributing is welcome! Just follow the group rules and be respectful to all members.",
+      "keywords": ["join", "who", "eligible", "membership", "anyone", "can i"],
+      "patterns": ["who can join", "can i join", "membership", "am i eligible"]
+    },
+    {
+      "id": "about_3",
+      "category": "About",
+      "question": "What are the group rules?",
+      "answer": "1) Be respectful and kind.\n2) No spam or self-promotion without permission.\n3) Stay on topic.\n4) No offensive or harmful content.\n5) Help others when you can.\nBreaking rules may lead to removal.",
+      "keywords": ["rules", "guidelines", "policy", "conduct", "behavior", "etiquette"],
+      "patterns": ["group rules", "rules of", "guidelines", "code of conduct", "rules"]
+    },
+    {
+      "id": "about_4",
+      "category": "About",
+      "question": "Who are the admins?",
+      "answer": "Admins are listed in the group description and pinned message. You can message any of them directly for help.",
+      "keywords": ["admin", "admins", "moderator", "owner", "who runs"],
+      "patterns": ["who are admins", "admins", "moderators", "who runs"]
+    },
+    {
+      "id": "about_5",
+      "category": "About",
+      "question": "Is this group free to join?",
+      "answer": "Yes, joining the group is completely free. Registration is also free.",
+      "keywords": ["free", "cost", "charge", "fee", "price", "paid", "join"],
+      "patterns": ["free to join", "cost to join", "is it free"]
+    },
+    {
+      "id": "reg_1",
+      "category": "Registration",
+      "question": "How do I register?",
+      "answer": "Registration is quick: fill the registration form shared in the group, enter your name, phone and email, and submit. You'll get a confirmation message once done.",
+      "keywords": ["register", "registration", "signup", "sign", "up", "form", "enroll", "how"],
+      "patterns": ["how to register", "how do i register", "registration process", "sign up", "register me"]
+    },
+    {
+      "id": "reg_2",
+      "category": "Registration",
+      "question": "Why should I register?",
+      "answer": "Registered members get: access to exclusive resources, event invites, certificates, priority support, and updates. Many members haven't registered yet — don't miss out!",
+      "keywords": ["why", "register", "benefit", "benefits", "advantage", "reason", "should"],
+      "patterns": ["why register", "benefits of register", "what do i get", "why should i", "why registration"]
+    },
+    {
+      "id": "reg_3",
+      "category": "Registration",
+      "question": "Is registration free?",
+      "answer": "Yes! Registration is completely free. There are no hidden charges.",
+      "keywords": ["free", "cost", "charge", "fee", "price", "paid", "registration"],
+      "patterns": ["is it free", "registration free", "any fee", "cost of registration"]
+    },
+    {
+      "id": "reg_4",
+      "category": "Registration",
+      "question": "I registered but didn't get confirmation. What now?",
+      "answer": "Please wait up to 24 hours. If still nothing, message an admin with your name and registered email so we can verify and resend.",
+      "keywords": ["confirmation", "not received", "no confirmation", "verify", "resend", "missing"],
+      "patterns": ["no confirmation", "didn't get", "not received", "confirmation missing", "no email"]
+    },
+    {
+      "id": "reg_5",
+      "category": "Registration",
+      "question": "Can I update my registration details?",
+      "answer": "Yes, message an admin with your updated details and we'll update your record.",
+      "keywords": ["update", "change", "details", "edit", "modify", "registration"],
+      "patterns": ["update registration", "change details", "edit registration", "modify"]
+    },
+    {
+      "id": "reg_6",
+      "category": "Registration",
+      "question": "Where is the registration form link?",
+      "answer": "The registration form link is pinned in the group. Scroll up to the pinned message, or ask an admin for the link.",
+      "keywords": ["link", "form", "registration", "where", "pinned", "url"],
+      "patterns": ["registration link", "form link", "where is form", "pinned"]
+    },
+    {
+      "id": "benefit_1",
+      "category": "Benefits",
+      "question": "What benefits do registered members get?",
+      "answer": "Registered members receive: curated learning resources, weekly tips, event & workshop invites, networking with peers, mentorship access, and completion certificates.",
+      "keywords": ["benefits", "perks", "advantages", "get", "receive", "registered", "what"],
+      "patterns": ["benefits", "what do registered", "perks", "advantages", "what benefits"]
+    },
+    {
+      "id": "benefit_2",
+      "category": "Benefits",
+      "question": "Are there certificates?",
+      "answer": "Yes, active registered members who complete activities receive certificates of participation/completion.",
+      "keywords": ["certificate", "certificates", "completion", "participation", "get"],
+      "patterns": ["certificate", "certificates available", "do i get certificate", "cert"]
+    },
+    {
+      "id": "benefit_3",
+      "category": "Benefits",
+      "question": "Are there events or workshops?",
+      "answer": "Yes! We host regular online workshops, Q&A sessions and guest talks. Registered members get priority invites and reminders.",
+      "keywords": ["events", "workshops", "sessions", "webinars", "talks", "meetup"],
+      "patterns": ["events", "workshops", "webinars", "sessions", "meetups"]
+    },
+    {
+      "id": "benefit_4",
+      "category": "Benefits",
+      "question": "Do registered members get study materials?",
+      "answer": "Yes, registered members get access to curated study materials, notes and resource links shared periodically.",
+      "keywords": ["study", "materials", "resources", "notes", "learning", "content"],
+      "patterns": ["study materials", "resources", "notes", "materials"]
+    },
+    {
+      "id": "benefit_5",
+      "category": "Benefits",
+      "question": "Is there mentorship support?",
+      "answer": "Yes, registered members can request mentorship/guidance from experienced members and admins.",
+      "keywords": ["mentor", "mentorship", "guidance", "support", "help"],
+      "patterns": ["mentorship", "mentor", "guidance"]
+    },
+    {
+      "id": "schedule_1",
+      "category": "Schedule",
+      "question": "When are sessions or events held?",
+      "answer": "Sessions are usually held on weekends or evenings. Exact date/time is announced in the group. Registered members get reminders.",
+      "keywords": ["when", "schedule", "time", "date", "session", "event", "timing"],
+      "patterns": ["when is session", "schedule", "timing", "what time", "date of event"]
+    },
+    {
+      "id": "schedule_2",
+      "category": "Schedule",
+      "question": "How will I be notified of events?",
+      "answer": "Events are announced in the group and registered members receive direct reminders/invites.",
+      "keywords": ["notify", "notification", "reminder", "announce", "update"],
+      "patterns": ["how notified", "reminder", "notification", "updates"]
+    },
+    {
+      "id": "use_1",
+      "category": "How to use",
+      "question": "How do I ask a question here?",
+      "answer": "Just type your question in the chat box and press send. I'll match it to our FAQ and reply instantly. You can also tap the suggested topics.",
+      "keywords": ["ask", "question", "how", "use", "chat", "type"],
+      "patterns": ["how to ask", "how to use", "how do i ask", "how does this work"]
+    },
+    {
+      "id": "use_2",
+      "category": "How to use",
+      "question": "Can I suggest a new FAQ?",
+      "answer": "Absolutely! Send your suggested question and answer to an admin, and we'll add it to the knowledge base.",
+      "keywords": ["suggest", "add", "new", "faq", "contribute", "idea"],
+      "patterns": ["suggest faq", "add question", "contribute", "suggest new"]
+    },
+    {
+      "id": "use_3",
+      "category": "How to use",
+      "question": "Can I share this bot link with others?",
+      "answer": "Yes! Share the link with anyone who might benefit. The more the merrier.",
+      "keywords": ["share", "link", "others", "forward", "send"],
+      "patterns": ["share link", "can i share", "forward link"]
+    },
+    {
+      "id": "tech_1",
+      "category": "Technical",
+      "question": "The bot didn't understand my question. What should I do?",
+      "answer": "Try rephrasing with simpler keywords, or tap one of the suggested topics. If still stuck, message an admin directly.",
+      "keywords": ["not understood", "didn't understand", "wrong", "incorrect", "error", "misunderstood"],
+      "patterns": ["didn't understand", "not working", "wrong answer", "error", "not helpful"]
+    },
+    {
+      "id": "tech_2",
+      "category": "Technical",
+      "question": "Is my data safe?",
+      "answer": "We only store the minimum needed for registration. Your data is not shared with third parties. Chat messages are used to improve the FAQ only.",
+      "keywords": ["data", "privacy", "safe", "security", "personal", "information"],
+      "patterns": ["data safe", "privacy", "security", "personal data", "is my data safe"]
+    },
+    {
+      "id": "tech_3",
+      "category": "Technical",
+      "question": "The link is not opening. What should I do?",
+      "answer": "Try opening in a different browser or updating your browser. Ensure you have internet. If still failing, ask an admin for an alternate link.",
+      "keywords": ["link", "not opening", "not working", "browser", "error", "load"],
+      "patterns": ["link not opening", "not loading", "can't open", "won't open"]
+    },
+    {
+      "id": "tech_4",
+      "category": "Technical",
+      "question": "Can I use this on mobile?",
+      "answer": "Yes, the chatbot is mobile-friendly. Just open the link in your phone browser.",
+      "keywords": ["mobile", "phone", "smartphone", "android", "iphone", "device"],
+      "patterns": ["mobile", "on phone", "smartphone", "android", "iphone"]
+    },
+    {
+      "id": "contact_1",
+      "category": "Contact",
+      "question": "How do I contact an admin?",
+      "answer": "Message any of the group admins directly on WhatsApp, or email the support address shared in the group pinned message.",
+      "keywords": ["contact", "admin", "support", "help", "reach", "message"],
+      "patterns": ["contact admin", "reach admin", "support", "help me", "contact support"]
+    },
+    {
+      "id": "contact_2",
+      "category": "Contact",
+      "question": "How do I report a problem or spam?",
+      "answer": "Forward the message to an admin or use the 'Report' option. We review reports within 24 hours.",
+      "keywords": ["report", "spam", "problem", "issue", "complain", "abuse"],
+      "patterns": ["report", "spam", "complain", "problem", "report spam"]
+    },
+    {
+      "id": "contact_3",
+      "category": "Contact",
+      "question": "How do I leave the group?",
+      "answer": "You can exit the group anytime via WhatsApp group settings. We'll be sad to see you go!",
+      "keywords": ["leave", "exit", "quit", "remove", "unsubscribe"],
+      "patterns": ["leave group", "exit group", "quit", "unsubscribe"]
+    },
+    {
+      "id": "payment_1",
+      "category": "Fees & Payment",
+      "question": "Are there any fees or charges?",
+      "answer": "No. Joining and registration are completely free. There are no hidden charges.",
+      "keywords": ["fee", "fees", "charge", "charges", "payment", "cost", "price", "paid"],
+      "patterns": ["any fee", "charges", "payment", "cost", "price", "paid"]
+    },
+    {
+      "id": "payment_2",
+      "category": "Fees & Payment",
+      "question": "Will there be paid courses in future?",
+      "answer": "Some advanced workshops may be paid in future, but core community access remains free. Announcements will be made in the group.",
+      "keywords": ["paid", "course", "future", "premium", "advanced", "workshop"],
+      "patterns": ["paid course", "premium", "future paid", "advanced course"]
+    }
+  ]
+}
