@@ -1,0 +1,49 @@
+# Deploys prototype/ to the S3 website on every push to main that changes it.
+# One-time setup in GitHub → Settings → Secrets and variables → Actions:
+#   Secrets:   AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY
+#   Variables: S3_BUCKET (globally unique, e.g. gndec-aws-chatbot), AWS_REGION (optional, default ap-south-1)
+name: Deploy prototype to S3
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "prototype/**"
+      - ".github/workflows/deploy-prototype.yml"
+  workflow_dispatch:   # lets you click "Run workflow" by hand
+
+concurrency:
+  group: deploy-prototype
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      AWS_REGION: ${{ vars.AWS_REGION || 'ap-south-1' }}
+      S3_BUCKET: ${{ vars.S3_BUCKET }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check files
+        run: |
+          test -n "$S3_BUCKET" || { echo "Set the S3_BUCKET repository variable first."; exit 1; }
+          node --check prototype/faq.js
+          if grep -Eq "sk-stu-[A-Za-z0-9]{8,}" prototype/*.js prototype/*.html; then
+            echo "A real API key appears to be committed in prototype/. Remove it."; exit 1
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install boto3
+
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: ${{ env.AWS_REGION }}
+
+      - name: Deploy
+        run: python prototype/deploy_s3.py
